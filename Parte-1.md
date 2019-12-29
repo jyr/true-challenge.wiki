@@ -41,3 +41,15 @@ Se usa Postgresql como servidor de base de datos, contiene una sola.
 9. **S3**
 
 Contiene el bucket *zappa-dwjphz146* para almacenar la libreria de geodjango usado para almacenar la latitud y longitud. También se usa para almacenar la última versión del API cuando se hace el deployment.
+
+## Particularidades.
+
+**Puntos de mejora**
+
+* Mejorar la implementación en la parte de upload de imágenes para organizar los directorios usando los ids de los dueños/propiedades de las imágenes.
+* Hacer la infraestructura como código, usar algo como Terraform para tener soporte de multiproveedor.
+* El uso de zappa + docker ayuda bastante para ofrecer una mejor experiencia al desarrollador y que el mismo puedo hacer sus deployments.
+* Implementar una capa de auth (cognito) para proteger el API
+
+**Problemas de la infraestructura** 
+* Zappa tiene áreas de oportunidad en la parte de visibilidad de logs. 
